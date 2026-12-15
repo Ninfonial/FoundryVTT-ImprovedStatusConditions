@@ -4,6 +4,10 @@
       "Placeholder": "Filter statuses…",
       "NoMatch": "No matching statuses"
     },
+    "Custom": {
+      "Placeholder": "Custom condition…",
+      "Remove": "Remove {name}"
+    },
     "Settings": {
       "ShowLabels": {
         "Name": "Show status names on tokens",

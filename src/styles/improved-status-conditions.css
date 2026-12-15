@@ -2,16 +2,12 @@
   display: none !important;
 }
 
-#token-hud .status-effects .isc-filter {
-  grid-column: 1 / -1;
-  position: sticky;
-  top: 0;
-  z-index: 1;
+#token-hud .status-effects .isc-input {
   box-sizing: border-box;
   width: 100%;
   min-width: 0;
   height: 24px;
-  margin: 0 0 2px;
+  margin: 0;
   padding: 0 6px;
   border: 1px solid #7a7971;
   border-radius: 4px;
@@ -24,11 +20,19 @@
   user-select: text;
 }
 
-#token-hud .status-effects .isc-filter::placeholder {
+#token-hud .status-effects .isc-filter {
+  grid-column: 1 / -1;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin-bottom: 2px;
+}
+
+#token-hud .status-effects .isc-input::placeholder {
   color: #a5a397;
 }
 
-#token-hud .status-effects .isc-filter:focus {
+#token-hud .status-effects .isc-input:focus {
   border-color: #ff6400;
   outline: none;
   box-shadow: 0 0 4px #ff6400;
@@ -41,4 +45,62 @@
   font-size: 12px;
   line-height: 1.3;
   text-align: center;
+}
+
+/* Zero width plus full minimum width: long names never widen the palette. */
+#token-hud .status-effects .isc-custom {
+  grid-column: 1 / -1;
+  order: 9999;
+  width: 0;
+  min-width: 100%;
+  margin-top: 2px;
+}
+
+#token-hud .status-effects .isc-custom-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-top: 4px;
+}
+
+#token-hud .status-effects .isc-custom-list:empty {
+  display: none;
+}
+
+#token-hud .status-effects .isc-custom-condition {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  box-sizing: border-box;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 3px 6px;
+  border: 1px solid #7a7971;
+  border-radius: 4px;
+  background: #35333d;
+  color: #f0f0e0;
+  font-size: 12px;
+  line-height: 1.2;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+#token-hud .status-effects .isc-custom-condition:is(:hover, :focus-visible) {
+  border-color: #ff6400;
+  outline: none;
+}
+
+#token-hud .status-effects .isc-custom-condition span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#token-hud .status-effects .isc-custom-condition i {
+  flex: none;
+  margin: 0;
+  font-size: 11px;
 }

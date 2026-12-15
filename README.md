@@ -10,6 +10,11 @@ A Foundry VTT module for **Foundry v14** (verified 14.371) and **dnd5e 6** (veri
 - <kbd>Enter</kbd> toggles the status when only one is left.
 - <kbd>Esc</kbd> clears the text.
 
+**Custom conditions.** Type a name such as `Slowed` in the box below the icons and press <kbd>Enter</kbd>. The token gets an icon and the name, as a reminder only: it changes nothing on the actor's statistics.
+
+- The token's custom conditions are listed below the box. Click one to remove it.
+- They also appear under Temporary Effects on the character sheet.
+
 **Status names on tokens.** Small text beside each status icon says what it is.
 
 - Levels and concentration are included, such as "Exhaustion (2)" and "Concentrating: Bless".

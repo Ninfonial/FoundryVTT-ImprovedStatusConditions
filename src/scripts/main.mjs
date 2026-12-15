@@ -1,5 +1,5 @@
 import { MODULE_ID } from "./constants.mjs";
-import { onCloseTokenHUD, onRenderTokenHUD } from "./filter.mjs";
+import { onChangeActiveEffect, onCloseTokenHUD, onRenderTokenHUD } from "./hud.mjs";
 import { onRefreshToken, refreshAllLabels } from "./labels.mjs";
 
 Hooks.once("init", () => {
@@ -41,3 +41,4 @@ Hooks.once("init", () => {
 Hooks.on("renderTokenHUD", onRenderTokenHUD);
 Hooks.on("closeTokenHUD", onCloseTokenHUD);
 Hooks.on("refreshToken", onRefreshToken);
+for ( const action of ["create", "update", "delete"] ) Hooks.on(`${action}ActiveEffect`, onChangeActiveEffect);

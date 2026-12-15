@@ -1,8 +1,8 @@
 {
   "id": "improved-status-conditions",
   "title": "Improved Status Conditions",
-  "description": "Adds a type-to-filter box to the Token HUD's Assign Status Effects palette, and small text on tokens naming the statuses that affect them.",
-  "version": "1.0.0",
+  "description": "Adds a type-to-filter box to the Token HUD's Assign Status Effects palette, a box for custom reminder conditions, and small text on tokens naming the statuses that affect them.",
+  "version": "1.1.0",
   "authors": [{ "name": "Ninfonial", "url": "https://github.com/Ninfonial" }],
   "compatibility": { "minimum": "14", "verified": "14.371" },
   "relationships": {
