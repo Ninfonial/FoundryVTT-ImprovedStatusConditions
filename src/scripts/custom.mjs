@@ -59,12 +59,9 @@ function renderList(list, actor) {
  * Create the custom condition box and list for the HUD.
  * @param {Actor} actor
  * @param {(input: HTMLInputElement) => void} onClear    Called after the box is emptied by adding a condition.
- * @returns {{ section: HTMLElement, input: HTMLInputElement, refresh: () => void }}
+ * @returns {{ input: HTMLInputElement, list: HTMLElement, refresh: () => void }}
  */
 export function createCustomSection(actor, onClear) {
-  const section = document.createElement("div");
-  section.className = "isc-custom";
-
   const input = document.createElement("input");
   input.type = "text";
   input.className = "isc-input isc-custom-input";
@@ -85,6 +82,5 @@ export function createCustomSection(actor, onClear) {
   const refresh = () => renderList(list, actor);
   refresh();
 
-  section.append(input, list);
-  return { section, input, refresh };
+  return { input, list, refresh };
 }

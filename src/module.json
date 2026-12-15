@@ -2,7 +2,7 @@
   "id": "improved-status-conditions",
   "title": "Improved Status Conditions",
   "description": "Adds a type-to-filter box to the Token HUD's Assign Status Effects palette, a box for custom reminder conditions, and small text on tokens naming the statuses that affect them.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "authors": [{ "name": "Ninfonial", "url": "https://github.com/Ninfonial" }],
   "compatibility": { "minimum": "14", "verified": "14.371" },
   "relationships": {
@@ -11,7 +11,7 @@
     ]
   },
   "esmodules": ["scripts/main.mjs"],
-  "styles": ["styles/improved-status-conditions.css"],
+  "styles": ["styles/hud.css"],
   "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
   "url": "https://github.com/Ninfonial/FoundryVTT-ImprovedStatusConditions",
   "manifest": "https://github.com/Ninfonial/FoundryVTT-ImprovedStatusConditions/releases/latest/download/module.json",

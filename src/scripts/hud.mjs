@@ -62,8 +62,18 @@ function applyFilter(palette) {
   return shown;
 }
 
+/**
+ * Give an element the full width of the icon grid. This is set here, not in the stylesheet, so that a browser holding
+ * an outdated stylesheet after an update cannot squeeze the element into a single icon's cell.
+ */
+function spanPalette(element) {
+  element.style.gridColumn = "1 / -1";
+}
+
 /** Settings shared by both boxes. They have no name and their change event stops here: the HUD submits on change. */
 function prepareInput(input, value) {
+  spanPalette(input);
+  input.style.width = "100%";
   input.autocomplete = "off";
   input.spellcheck = false;
   input.setAttribute("aria-label", input.placeholder);
@@ -140,6 +150,7 @@ export function onRenderTokenHUD(app, element) {
 
   const filter = state.filterInput = createFilterInput(palette);
   const noMatch = document.createElement("div");
+  spanPalette(noMatch);
   noMatch.className = `isc-no-match ${HIDDEN}`;
   noMatch.textContent = game.i18n.localize("ISC.Filter.NoMatch");
   palette.prepend(filter, noMatch);
@@ -152,7 +163,8 @@ export function onRenderTokenHUD(app, element) {
   state.customInput = custom?.input ?? null;
   state.refreshCustom = custom?.refresh ?? null;
   if ( custom ) {
-    palette.append(custom.section);
+    spanPalette(custom.list);
+    palette.append(custom.input, custom.list);
     if ( priorCustom ) custom.input.setSelectionRange(priorCustom.selectionStart, priorCustom.selectionEnd);
   }
 
