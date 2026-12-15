@@ -1,0 +1,33 @@
+{
+  "ISC": {
+    "Filter": {
+      "Placeholder": "Filter statuses…",
+      "NoMatch": "No matching statuses"
+    },
+    "Settings": {
+      "ShowLabels": {
+        "Name": "Show status names on tokens",
+        "Hint": "Draw small text on each token naming the statuses affecting it. Only changes what you see."
+      },
+      "Position": {
+        "Name": "Status name position",
+        "Hint": "Where the names are drawn. Only changes what you see.",
+        "Beside": "On the token, beside the icons",
+        "Right": "Outside the token, to the right",
+        "Above": "Above the token",
+        "Below": "Below the token"
+      },
+      "FontSize": {
+        "Name": "Status name text size",
+        "Hint": "Size in pixels on a 100-pixel grid; scales with the scene's grid size. Only changes what you see."
+      },
+      "Audience": {
+        "Name": "Who sees status names",
+        "Hint": "Applies to the whole world. This affects only the text, not the status icons.",
+        "All": "Everyone",
+        "Owner": "The GM and each token's owners",
+        "GM": "The GM only"
+      }
+    }
+  }
+}
